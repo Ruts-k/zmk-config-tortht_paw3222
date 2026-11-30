@@ -33,6 +33,7 @@
 
 &mt {
     flavor = "balanced";
+    tapping-term-ms = <200>;                     // 200msを超えると長押し判定になる。
     quick-tap-ms = <0>;
 };
 
